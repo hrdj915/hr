@@ -1,0 +1,159 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://frolicking-peony-60048a.netlify.app/
+Subject: =?utf-8?Q?For=20Afra=20=E2=99=A5?=
+Date: Wed, 2 Dec 2026 15:52:33 +0500
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--vINGV6p5RKWtDh5HPYDqznKtFDuvxZfEmpC6H1Vies----"
+
+
+------MultipartBoundary--vINGV6p5RKWtDh5HPYDqznKtFDuvxZfEmpC6H1Vies----
+Content-Type: text/html
+Content-ID: <frame-460A7E06E1DDE1320EF57D2A99B2A8C3@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://frolicking-peony-60048a.netlify.app/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-2b5303db-f064-4d88-a702-a6b361aee5ae@mhtml.blink" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Afra ♥</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  
+</head>
+<body>
+  <button class="music-btn" id="musicBtn" title="Toggle Music">🔊</button>
+
+  <main class="card" id="card" style="animation: 0.35s ease 0s 1 normal none running cardIn;">
+        <div class="top-text">Aslam O Alaikum Jani</div>
+        <div class="emoji-circle">🦗</div>
+        <h1>Tiddiye ✨!</h1>
+        <p>Afra Sab kuch Dekhna aak aak cheez,buht pyaar se banai hai apky liye.</p>
+        <button class="btn"> Start ♥</button>
+      </main>
+
+  <!-- Continuous loop audio at low volume (0.22) -->
+  <video id="bgMedia" src="https://frolicking-peony-60048a.netlify.app/video_1.mp4" loop="" preload="auto" style="display:none;"></video>
+
+  
+
+
+
+</body></html>
+------MultipartBoundary--vINGV6p5RKWtDh5HPYDqznKtFDuvxZfEmpC6H1Vies----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap
+
+@charset "utf-8";
+
+@font-face { font-family: "Dancing Script"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7B1i03Rep8hNP6pnxP.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Dancing Script"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7B1i03ROp8hNP6pnxP.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Dancing Script"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7B1i03Sup8hNP6pg.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yygg_vbd-E.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yygg_vbd-E.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yygg_vbd-E.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 400; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yygg_vbd-E.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yygg_vbd-E.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yygg_vbd-E.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 500; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yygg_vbd-E.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yygg_vbd-E.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yygg_vbd-E.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 600; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko70yygg_vbd-E.woff2") format("woff2"); unicode-range: U+460-52F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko50yygg_vbd-E.woff2") format("woff2"); unicode-range: U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko40yygg_vbd-E.woff2") format("woff2"); unicode-range: U+100-2BA, U+2BD-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-2FF, U+304, U+308, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+@font-face { font-family: "Plus Jakarta Sans"; font-style: normal; font-weight: 700; font-display: swap; src: url("https://fonts.gstatic.com/s/plusjakartasans/v12/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2") format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+304, U+308, U+329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+------MultipartBoundary--vINGV6p5RKWtDh5HPYDqznKtFDuvxZfEmpC6H1Vies----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-2b5303db-f064-4d88-a702-a6b361aee5ae@mhtml.blink
+
+@charset "utf-8";
+
+:root { --bg-top: #290c47; --bg-mid: #12071f; --bg-bottom: #07040b; --card-bg: rgba(18, 10, 30, 0.94); --card-border: rgba(192, 132, 252, 0.24); --accent-soft: #c084fc; --accent-bright: #e879f9; --text-main: #f5effb; --text-muted: #cbb9e0; --btn-grad: linear-gradient(135deg, #8b5cf6 0%, #c026d3 100%); --green-grad: linear-gradient(135deg, #16a34a 0%, #15803d 100%); --red-grad: linear-gradient(135deg, #e11d48 0%, #be123c 100%); }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; font-family: "Plus Jakarta Sans", Arial, sans-serif; color: var(--text-main); background: radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.22), transparent 52%),
+        radial-gradient(circle at top, var(--bg-top) 0%, var(--bg-mid) 56%, var(--bg-bottom) 100%); text-align: center; overflow-x: hidden; }
+
+.music-btn { position: fixed; top: 15px; right: 15px; z-index: 20; width: 44px; height: 44px; border-radius: 50%; border: 1px solid rgba(192, 132, 252, 0.35); background: rgba(24, 12, 41, 0.92); color: var(--accent-bright); font-size: 18px; cursor: pointer; box-shadow: rgba(0, 0, 0, 0.55) 0px 10px 25px; transition: transform 0.2s, border-color 0.2s; }
+
+.music-btn:active { transform: scale(0.94); }
+
+.card { width: 100%; max-width: 390px; padding: 28px 22px; border-radius: 26px; background: var(--card-bg); border: 1px solid var(--card-border); box-shadow: rgba(0, 0, 0, 0.78) 0px 24px 60px, rgba(255, 255, 255, 0.05) 0px 1px 0px inset; backdrop-filter: blur(12px); animation: 0.35s ease 0s 1 normal none running cardIn; }
+
+@keyframes cardIn { 
+  0% { opacity: 0; transform: translateY(10px) scale(0.985); }
+  100% { opacity: 1; transform: translateY(0px) scale(1); }
+}
+
+.top-text { font-size: 12.5px; letter-spacing: 0.6px; color: var(--accent-soft); margin-bottom: 14px; font-weight: 700; text-transform: uppercase; }
+
+.emoji-circle { width: 106px; height: 106px; margin: 0px auto 16px; border-radius: 50%; background: radial-gradient(circle, rgba(168, 85, 247, 0.22), rgba(15, 8, 26, 0.9)); border: 1.5px solid rgba(192, 132, 252, 0.32); box-shadow: rgba(147, 51, 234, 0.22) 0px 10px 28px; display: grid; place-items: center; font-size: 54px; }
+
+h1 { font-family: "Dancing Script", cursive; margin: 0px 0px 12px; font-size: 36px; line-height: 1.15; color: var(--accent-bright); font-weight: 700; }
+
+p { margin: 0px 0px 22px; font-size: 14.5px; line-height: 1.6; color: var(--text-muted); }
+
+.btn { padding: 12px 26px; border: none; border-radius: 999px; font-size: 14.5px; font-weight: 700; color: rgb(255, 255, 255); background: var(--btn-grad); cursor: pointer; box-shadow: rgba(147, 51, 234, 0.35) 0px 10px 24px; transition: transform 0.18s, opacity 0.2s; }
+
+.btn:active { transform: scale(0.96); }
+
+.btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-top: 6px; }
+
+.btn-yes { padding: 12px 24px; border: none; border-radius: 999px; font-size: 14.5px; font-weight: 700; color: rgb(255, 255, 255); background: var(--green-grad); cursor: pointer; box-shadow: rgba(22, 163, 74, 0.3) 0px 8px 20px; }
+
+.btn-no-static { padding: 12px 22px; border: none; border-radius: 999px; font-size: 14.5px; font-weight: 700; color: rgb(255, 255, 255); background: var(--red-grad); cursor: pointer; box-shadow: rgba(225, 29, 72, 0.3) 0px 8px 20px; }
+
+.escape-box { position: relative; width: 100%; height: 138px; margin: 10px 0px 18px; border-radius: 18px; background: rgba(10, 5, 18, 0.78); border: 1px dashed rgba(192, 132, 252, 0.32); overflow: hidden; }
+
+.escape-btn { position: absolute; top: 48px; left: 34px; padding: 10px 20px; border: none; border-radius: 999px; font-size: 13.5px; font-weight: 700; color: rgb(255, 255, 255); background: var(--red-grad); cursor: pointer; box-shadow: rgba(225, 29, 72, 0.35) 0px 8px 18px; transition: left 0.16s, top 0.16s; }
+
+.btn-forgive { width: 100%; padding: 13px 24px; border: none; border-radius: 999px; font-size: 15px; font-weight: 700; color: rgb(255, 255, 255); background: var(--green-grad); cursor: pointer; box-shadow: rgba(22, 163, 74, 0.32) 0px 10px 22px; }
+
+.memory-card { min-height: 175px; padding: 20px 16px; border-radius: 18px; background: rgba(29, 14, 48, 0.85); border: 1px solid rgba(192, 132, 252, 0.24); display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; margin-bottom: 14px; }
+
+.memory-icons { font-size: 34px; line-height: 1.2; }
+
+.memory-date { font-size: 12px; font-weight: 700; color: var(--accent-soft); background: rgba(168, 85, 247, 0.14); border: 1px solid rgba(192, 132, 252, 0.25); padding: 4px 12px; border-radius: 999px; }
+
+.memory-title { font-size: 16px; font-weight: 700; color: var(--text-main); }
+
+.memory-text { margin: 0px; font-size: 13.5px; line-height: 1.5; color: var(--text-muted); }
+
+.carousel-controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-bottom: 20px; }
+
+.arrow-btn { width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(192, 132, 252, 0.3); background: rgba(27, 13, 44, 0.9); color: var(--accent-bright); font-size: 17px; font-weight: 700; cursor: pointer; }
+
+.counter-pill { font-size: 13px; font-weight: 700; color: var(--text-main); padding: 5px 12px; border-radius: 999px; background: rgba(168, 85, 247, 0.16); border: 1px solid rgba(192, 132, 252, 0.22); }
+
+.letter-pad { text-align: left; padding: 18px 16px 18px 20px; margin-bottom: 22px; border-radius: 16px; background: repeating-linear-gradient(rgba(192, 132, 252, 0.05) 0px, rgba(192, 132, 252, 0.05) 26px, rgba(192, 132, 252, 0.16) 27px), rgba(12, 6, 22, 0.92); border-top: 1px solid rgba(192, 132, 252, 0.25); border-right: 1px solid rgba(192, 132, 252, 0.25); border-bottom: 1px solid rgba(192, 132, 252, 0.25); border-image: initial; border-left: 3px solid var(--accent-bright); max-height: 290px; overflow-y: auto; }
+
+.letter-pad p { font-family: "Dancing Script", cursive; font-size: 21px; line-height: 27px; color: rgb(243, 232, 255); margin: 0px 0px 12px; }
+
+.letter-pad p:last-child { margin-bottom: 0px; }
+
+.farewell-highlight { font-size: 15px; font-weight: 700; color: var(--accent-bright); margin: -8px 0px 22px; }
+------MultipartBoundary--vINGV6p5RKWtDh5HPYDqznKtFDuvxZfEmpC6H1Vies------
